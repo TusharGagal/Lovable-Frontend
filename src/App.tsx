@@ -1,20 +1,15 @@
-import { useState } from "react";
 import "./App.css";
-import { getChatResponse } from "./api/chat";
-import { WelcomeScreen } from "./components/welcomeScreen";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Index from "./pages";
 
 function App() {
-  const [response, setResponse] = useState("");
-  async function handleWelcomeSubmit(prompt: string) {
-    setResponse("Generating response...");
-    const result = await getChatResponse(prompt);
-    setResponse(result);
-    // console.log("Chat Response:", result);
-  }
-
   return (
     <div>
-      <WelcomeScreen onSubmit={handleWelcomeSubmit} response={response} />
+      <BrowserRouter>
+        <Routes>
+          <Route path="/*" element={<Index />} />
+        </Routes>
+      </BrowserRouter>
     </div>
   );
 }

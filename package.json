@@ -7,14 +7,18 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "e2b:build:dev": "cd react-vite-template && npx tsx build.dev.ts",
+    "e2b:build:prod": "cd react-vite-template && npx tsx build.prod.ts"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.16",
     "clsx": "^2.1.1",
+    "e2b": "^2.6.4",
     "lucide-react": "^0.552.0",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
+    "react-router-dom": "^7.9.5",
     "tailwind-merge": "^3.3.1",
     "tailwindcss": "^4.1.16"
   },
